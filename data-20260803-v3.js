@@ -49,6 +49,7 @@ const SITE = {
     },
     {
       title: "Reference Without Authority: How AI Systems Can Support but Not Replace Human Review of Discretionary Decisions",
+      authors: "Dong, L., Hu, K., Wang, D.",
       status: "Under review at a MIS Quarterly Special Issue."
     }
   ],
