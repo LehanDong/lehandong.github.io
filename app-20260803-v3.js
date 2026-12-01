@@ -41,6 +41,7 @@
   function renderResearchItem(item) {
     return `
       <article class="research-item">
+        ${item.authors ? `<p class="research-authors">${item.authors.replace(/&/g, "&amp;")}</p>` : ""}
         <h4>${item.title}. <span class="research-status">${item.status}</span></h4>
       </article>`;
   }
@@ -52,12 +53,16 @@
     target.innerHTML = `
       <h2 id="research-heading" class="section-title">Research</h2>
       <div class="research-group">
-        <h3>Working Papers</h3>
-        <div class="research-list">${SITE.workingPapers.map(renderResearchItem).join("")}</div>
+        <h3>Accepted Papers</h3>
+        <div class="research-list">${SITE.acceptedPapers.map(renderResearchItem).join("")}</div>
       </div>
       <div class="research-group">
-        <h3>Work in Progress</h3>
-        <div class="research-list">${SITE.workInProgress.map(renderResearchItem).join("")}</div>
+        <h3>Under Review</h3>
+        <div class="research-list">${SITE.underReview.map(renderResearchItem).join("")}</div>
+      </div>
+      <div class="research-group">
+        <h3>Working Papers</h3>
+        <div class="research-list">${SITE.workingPapers.map(renderResearchItem).join("")}</div>
       </div>
       <div class="research-group">
         <h3>Selected Presentations</h3>

@@ -41,10 +41,23 @@ const SITE = {
     }
   ],
 
-  workInProgress: [
+  underReview: [
+    {
+      title: "Epitome: An Open Experimental Platform for Human-AI Interaction Research",
+      authors: "Qu, J., Hu, K., Zhu, J., Ye, Y., Wang, Y., Li, W., Dong, L., Wang, X., Zhou, A., Jiang, B., Fu, X., & Evans, J.",
+      status: "Manuscript under consideration at Nature Computational Science."
+    },
     {
       title: "Reference Without Authority: How AI Systems Can Support but Not Replace Human Review of Discretionary Decisions",
-      status: "Manuscript in preparation for a MIS Quarterly Special Issue."
+      status: "Under review at a MIS Quarterly Special Issue."
+    }
+  ],
+
+  acceptedPapers: [
+    {
+      title: "When Do Facts Become Evidence? Evidentiary Threshold Signatures for Interpreting Agent Behavior",
+      authors: "Dong, L.*, Wang, D., & Zhang, M. (2026).",
+      status: "To appear in the 1st Workshop on Interpreting Agent Behavior (IAB) at NeurIPS 2026."
     }
   ],
 
@@ -98,5 +111,5 @@ const SITE = {
     experimenting with cocktails. The business leader I admire most is Lisa Su. One day, I hope
     to earn a pilot’s license, although my eyesight may have other plans.`,
 
-  updated: "November 2026"
+  updated: "December 2026"
 };
