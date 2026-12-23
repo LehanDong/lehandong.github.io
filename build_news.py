@@ -38,7 +38,7 @@ for y,items in groupby(rows,key=lambda row:row[0][:4]):
             art='<a class="poster-print" href="assets/iab-poster.png" target="_blank" rel="noopener"><img src="assets/iab-poster.png" width="1292" height="1800" alt="When Do Facts Become Evidence?"><span>View poster ↗</span></a>'
             art='<div class="sydney-pair"><a class="news-photo" href="assets/neurips.jpeg" target="_blank" rel="noopener"><img src="assets/neurips.jpeg" alt="Welcome sign at NeurIPS 2026 in Sydney"></a>'+art+'</div>'
         elif date=='2024-06' and kind=='Research':
-            art='<button class="news-photo gate" type="button" aria-haspopup="dialog" aria-label="Enlarge Tsinghua University gate"><img src="assets/tsinghua.jpeg" loading="lazy" alt="Tsinghua University gate"></button>'
+            art='<button class="news-photo gate" type="button" aria-haspopup="dialog" aria-label="Enlarge Tsinghua University gate"><img src="assets/tsinghua.jpeg?v=2" loading="lazy" alt="Tsinghua University gate"></button>'
         elif date=='2025' and kind=='Poster':
             art='<a class="poster-print informs-thumb" href="assets/informs.pdf" target="_blank" rel="noopener"><img src="assets/informs.png" alt="Occupational Gender Segregation in China"><span>View poster (PDF) ↗</span></a>'
         else:
@@ -49,6 +49,6 @@ for y,items in groupby(rows,key=lambda row:row[0][:4]):
         page+=f'''<article><div class="entry-copy"><div class="stamp"><time datetime="{date}">{month(date) or y}</time> · {escape(kind)}</div>
 <h3>{escape(title)}</h3><p>{body}</p></div>{art}</article>\n'''
     page+='</div></section>\n'
-page+='<dialog id="gate-view" aria-label="Tsinghua University"><form method="dialog"><button class="gate" aria-label="Close photo"><img src="assets/tsinghua.jpeg" loading="lazy" alt="Tsinghua University gate"><span aria-hidden="true">×</span></button></form></dialog>'
+page+='<dialog id="gate-view" aria-label="Tsinghua University"><form method="dialog"><button class="gate" aria-label="Close photo"><img src="assets/tsinghua.jpeg?v=2" loading="lazy" alt="Tsinghua University gate"><span aria-hidden="true">×</span></button></form></dialog>'
 page+='<a href="#main" class="archive-link">↑ Back to top</a><footer>'+s.split('<footer>')[1]
 (root/'news.html').write_text(page)
