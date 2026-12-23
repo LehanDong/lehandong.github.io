@@ -15,7 +15,7 @@ b=s.index('</section>',a)
 s=s[:a]+f'''<section id="news"><div class="section-heading"><h2>News</h2><a class="archive-link" href="news.html">View all news <span aria-hidden="true">→</span></a></div>
 <div class="news-box">{latest}</div>'''+s[b:]
 home.write_text(s)
-top=s.split('<main id="main">')[0].replace('· Research</title>','· News Archive</title>').replace(' aria-current="page"','').replace('<a href="life.html"', '<a href="news.html" aria-current="page">News</a><a href="life.html"')
+top=s.split('<main id="main">')[0].replace('· Research</title>','· News Archive</title>').replace(' aria-current="page"','').replace('<a href="index.html">Research</a>', '<a href="index.html" aria-current="page">Research</a>')
 years=list(dict.fromkeys(row[0][:4] for row in rows))
 links=''.join(f'<a href="#y{y}">{y}</a>' for y in years)
 page=top+f'''<main id="main" class="archive">
